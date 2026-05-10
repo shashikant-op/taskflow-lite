@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskFlow Lite</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>TaskFlow Lite</h1>
+
+    <form id="task-form">
+      <input type="text" id="task-input" placeholder="Enter task..." />
+      <button type="submit">Add</button>
+      <small id="error-msg"></small>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="task-list"></ul>
+
+    <p id="task-count"></p>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
